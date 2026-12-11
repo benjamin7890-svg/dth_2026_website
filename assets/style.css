@@ -5,7 +5,7 @@
 
 /* here we set up project specific variables - this way we can keep the style consistent across all pages and elements. You can also create variable names for specific fonts and other elements */
 :root {
-  --white: #ffffff;
+  --white: #fcfcfc;
   --black: #000000;
   --blue: #5899e2;
   --light-blue: #d6eaff;
@@ -75,7 +75,7 @@ section {
 }
 
 #bannerShadow {
-  background-color: rgba(160, 213, 240, 0.447);
+  background-color: rgba(69, 10, 146, 0.447);
   height: 100%;
 }
 
@@ -84,6 +84,7 @@ h1 {
   padding: 0;
   align-self: center;
   text-align: center;
+  color:#9de38c; 
 }
 
 /* carousel articles */
